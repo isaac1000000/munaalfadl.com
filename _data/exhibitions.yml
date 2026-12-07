@@ -1,13 +1,10 @@
-- section: "Upcoming"
+- section: "Solo Exhibitions since 2025"
   items:
     - name: "33°30′36″ N, 36°17′28″ E"
       venue: "Astoria Art Center"
       curator: "Curated by Natasha Kratonis"
       date: "September 2026"
       startDate: "2026-09"
-
-- section: "Solo Exhibitions since 2025"
-  items:
     - name: "33°30′47″N 36°18′34″E"
       venue: "Bar Zakh"
       curator: "Curated by El Ateeq Abba"
